@@ -1,16 +1,30 @@
-## Hi there 👋
+# Howdy, I'm Devona-Grant59 🍵
 
-<!--
-**Devona-Grant59/Devona-Grant59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist · PHP
 
-Here are some ideas to get you started:
+> Indie hacker | Python, Go & Rust. Playing with embedded hardware. Loves climbing and astronomy. Native Norwegian, learning Hungarian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Swift & iOS` · `TypeScript` · `Python & Flask` · `PHP` · `Swift` · `Scala`
+
+### Curious about
+
+- CSS
+- Python
+
+### A few things about me
+
+- 🎯 Interested in CSS and Python
+- 🔭 Currently building a weekend experiment
+- ⚡ Enjoys fountain pens and thrifting
+- 💬 Ask me about web performance
+
+### Beyond code
+
+- Enjoys blogging and game dev
+- A firm believer in good documentation
+
+### Languages
+
+- Japanese & Romanian speaker
+
+_Thanks for reading — feel free to look around._
